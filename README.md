@@ -1,9 +1,12 @@
 # Рецепты
 
-- [**Брауни**](brownie.md)
-- [**Банановые панкейки**](banana-pancake.md)
-- [**Картофель «Айдахо»**](idaho-potatoes.md)
-- [**Банановый хлеб**](banana-bread.md)
-- [***Американские блины***](american-pancakes.md)
-- [**Классическая шарлотка**](apple-pie.md)
-- [**Курица «Пикассо»**](chicken-Picasso.md)
+1. Основные:
+	1. [**Картофель «Айдахо»**](idaho1.potatoes.md)
+	1. [**Курица «Пикассо»**](chicken1.Picasso.md)
+
+1. Сладкое:
+	1. [**Брауни**](brownie.md)
+	1. [**Банановые панкейки**](banana1.pancake.md)
+	1. [**Банановый хлеб**](banana1.bread.md)
+	1. [***Американские блины***](american1.pancakes.md)
+	1. [**Классическая шарлотка**](apple1.pie.md)
